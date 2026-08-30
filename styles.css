@@ -94,3 +94,8 @@ body {
 
     cursor: pointer;
 }
+.cat {
+    width: 180px;
+    height: auto;
+    margin-bottom: 20px;
+}
