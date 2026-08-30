@@ -13,25 +13,67 @@
 
         <!-- HEADER -->
         <div class="header">
+
             <h3>Pomodoro Timer</h3>
 
             <div class="icons">
-                <img src="images/heart.png" alt="Favorite">
-                <img src="images/close.png" alt="Close">
+
+                <img
+    id="minimizeBtn"
+    src="images/heart.png"
+    alt="Minimize"
+>
+
+                <img
+                    id="closeBtn"
+                    src="images/close.png"
+                    alt="Close"
+                >
+
             </div>
+
         </div>
 
+
         <!-- MAIN TIMER AREA -->
-       <div class="board">
+        <div class="board">
 
-    <img src="images/cat.png" class="cat" alt="Cat">
+            <div class="focus-text">
+                Focus time left
+                <span id="timer">20:00</span>
+            </div>
 
-    <p>Let's time your focus</p>
 
-    <button id="startBtn">START</button>
+            <!-- CAT -->
+            <img
+                id="cat"
+                src="images/cat.png"
+                class="cat"
+                alt="Cat"
+            >
 
-</div>
+
+            <!-- START BUTTON -->
+            <button id="startBtn">
+                START
+            </button>
+
+
+            <!-- RESET BUTTON -->
+            <button
+                id="resetBtn"
+                class="hidden"
+            >
+                RESET
+            </button>
+
+        </div>
+
     </div>
 
+
+    <script src="script.js"></script>
+
 </body>
+
 </html>
