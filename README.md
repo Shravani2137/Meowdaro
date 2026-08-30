@@ -1,8 +1,8 @@
 # 🐱 Meowdaro
 
-A cute, minimal Pomodoro Timer desktop application built with **Electron.js**, inspired by a pixel-art cat theme.
+A cute, minimal Pomodoro Timer desktop application built with Electron.js, inspired by a pixel-art cat theme.
 
-Meowdaro helps you stay focused using a simple 20-minute Pomodoro timer with an animated cat companion. 🐱⏱️
+🔗 **View Figma Design https://www.figma.com/design/zb9iiRVvGRuFileCbuPr0a/Untitled?node-id=0-1&p=f&m=draw**
 
 ---
 
